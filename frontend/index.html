@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>همزة وصل | Hamzat Wasl</title>
+    <meta name="description" content="منصة تقنية لكسر حاجز التواصل مع ذوي الهمم من الصم والبكم">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="landing-page">
+    <!-- Animated Background -->
+    <div class="animated-bg">
+        <div class="gradient-orb orb-1"></div>
+        <div class="gradient-orb orb-2"></div>
+        <div class="gradient-orb orb-3"></div>
+    </div>
+
+    <!-- Main Container -->
+    <div class="landing-container">
+        <!-- Logo & Branding -->
+        <div class="brand-section">
+            <div class="logo-wrapper">
+                <div class="logo-icon">
+                    <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <!-- Hand gesture / Sign language symbol -->
+                        <path d="M50 10 C30 10, 20 20, 20 35 L20 60 C20 70, 25 75, 35 75 L45 75"
+                            stroke="url(#gradient1)" stroke-width="4" stroke-linecap="round" fill="none" />
+                        <path d="M45 15 L45 70" stroke="url(#gradient1)" stroke-width="4" stroke-linecap="round" />
+                        <path d="M55 20 L55 75" stroke="url(#gradient1)" stroke-width="4" stroke-linecap="round" />
+                        <path d="M65 25 L65 70" stroke="url(#gradient1)" stroke-width="4" stroke-linecap="round" />
+                        <circle cx="50" cy="50" r="35" stroke="url(#gradient2)" stroke-width="2" fill="none"
+                            opacity="0.3" />
+                        <defs>
+                            <linearGradient id="gradient1" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" style="stop-color:#667eea;stop-opacity:1" />
+                                <stop offset="100%" style="stop-color:#764ba2;stop-opacity:1" />
+                            </linearGradient>
+                            <linearGradient id="gradient2" x1="0%" y1="0%" x2="100%" y2="0%">
+                                <stop offset="0%" style="stop-color:#f093fb;stop-opacity:1" />
+                                <stop offset="100%" style="stop-color:#f5576c;stop-opacity:1" />
+                            </linearGradient>
+                        </defs>
+                    </svg>
+                </div>
+                <h1 class="brand-title">همزة وصل</h1>
+                <p class="brand-subtitle">Hamzat Wasl</p>
+            </div>
+
+            <div class="tagline">
+                <p class="tagline-text">تقنية تذيب الحواجز.. وتصنع التواصل</p>
+                <div class="tagline-underline"></div>
+            </div>
+
+            <p class="description">
+                منصة ويب تفاعلية تكسر حاجز التواصل بين موظفي الخدمات العامة وذوي الهمم من الصم والبكم
+                <br>
+                عبر ترجمة فورية إلى لغة الإشارة المصرية الموحدة
+            </p>
+        </div>
+
+        <!-- Main CTA Button -->
+        <div class="cta-section">
+            <a href="communication.html" class="btn-primary">
+                <span class="btn-icon">🤝</span>
+                <span class="btn-text">ابدأ جلسة تواصل</span>
+                <span class="btn-shine"></span>
+            </a>
+
+            <button class="btn-secondary" id="settingsBtn">
+                <span class="btn-icon">⚙️</span>
+                <span class="btn-text">الإعدادات</span>
+            </button>
+        </div>
+
+        <!-- Features Grid -->
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon">🎯</div>
+                <h3>سهولة الاستخدام</h3>
+                <p>واجهة بسيطة وسريعة مصممة للبيئة الحكومية</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">🤖</div>
+                <h3>شخصية ثلاثية الأبعاد</h3>
+                <p>أفاتار واقعي يترجم لغة الإشارة بدقة</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">⚡</div>
+                <h3>ترجمة فورية</h3>
+                <p>تحويل فوري من النص إلى لغة الإشارة</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">📚</div>
+                <h3>قاموس شامل</h3>
+                <p>مكتبة كبيرة من الجمل والعبارات الشائعة</p>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <footer class="landing-footer">
+            <p>© 2024 همزة وصل - جميع الحقوق محفوظة</p>
+            <p class="footer-tagline">نحو مجتمع أكثر شمولاً وتواصلاً</p>
+        </footer>
+    </div>
+
+    <!-- Settings Modal -->
+    <div class="modal" id="settingsModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>الإعدادات</h2>
+                <button class="modal-close" id="closeModal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="setting-item">
+                    <label for="speedControl">سرعة الإشارة</label>
+                    <input type="range" id="speedControl" min="0.5" max="2" step="0.1" value="1">
+                    <span id="speedValue">1.0x</span>
+                </div>
+
+                <div class="setting-item">
+                    <label for="languageSelect">لغة الواجهة</label>
+                    <select id="languageSelect">
+                        <option value="ar" selected>العربية</option>
+                        <option value="en">English</option>
+                    </select>
+                </div>
+
+                <div class="setting-item">
+                    <label for="subtitlesToggle">إظهار الترجمة النصية</label>
+                    <label class="toggle-switch">
+                        <input type="checkbox" id="subtitlesToggle" checked>
+                        <span class="toggle-slider"></span>
+                    </label>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button class="btn-primary" id="saveSettings">حفظ الإعدادات</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/landing.js"></script>
+</body>
+
+</html>
